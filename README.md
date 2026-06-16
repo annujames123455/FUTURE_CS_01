@@ -16,7 +16,7 @@ To perform a passive vulnerability assessment of a live website and identify pot
 
 ## Report
 
-📄 Full report available in this repository.
+📄 View Full Report :https://github.com/annujames123455/FUTURE_CS_01/blob/main/Vulnerability_Assessment_Report.pdf
 
 ## Findings
 
